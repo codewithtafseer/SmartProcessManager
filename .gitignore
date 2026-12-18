@@ -1,0 +1,4 @@
+*.o
+spm
+activity.log
+build-error.log

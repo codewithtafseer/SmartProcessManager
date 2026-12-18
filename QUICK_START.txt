@@ -1,0 +1,15 @@
+SPM FEDORA QUICK START
+======================
+
+1. Open Fedora Terminal (Ctrl+Alt+T).
+2. Install packages:
+   sudo dnf install gcc make gtk4-devel pkgconf-pkg-config unzip -y
+3. Go to the extracted project folder.
+4. Build:
+   make clean
+   make
+5. Run:
+   ./spm
+
+For full instructions read INSTALL.md.
+Normal monitoring does not require sudo.
